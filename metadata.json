@@ -1,0 +1,8 @@
+{
+  "name": "Virel — Global Financial Infrastructure",
+  "description": "Next-generation global payments platform with interactive checkout demonstrations, developer API playground, and a complete merchant dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

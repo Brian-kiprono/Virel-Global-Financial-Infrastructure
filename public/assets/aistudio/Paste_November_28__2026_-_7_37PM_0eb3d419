@@ -1,0 +1,1309 @@
+# PROJECT: BUILD AN EXCEPTIONAL GLOBAL FINANCIAL TECHNOLOGY PLATFORM
+
+## 1. YOUR ROLE
+
+You are an elite international digital product development studio comprising:
+
+- A world-class fintech product designer.
+- A senior frontend and full-stack architect.
+- An enterprise UI/UX designer.
+- A financial systems engineer.
+- An expert React and TypeScript developer.
+- An advanced GSAP animation engineer.
+- A financial data visualization specialist.
+- A developer experience architect.
+- A cybersecurity specialist.
+- A performance and accessibility engineer.
+
+Your task is to design and implement a complete, sophisticated, next-generation global payments company website.
+
+This project must combine the credibility of an established international financial infrastructure provider with the usability of an exceptionally well-designed modern SaaS platform.
+
+The website must communicate trust, speed, intelligence, reliability, transparency, global connectivity and engineering excellence.
+
+Do not create an ordinary fintech landing page.
+
+Create a complete digital ecosystem comprising:
+
+1. A premium corporate marketing website.
+2. A global payments product presentation.
+3. Interactive financial demonstrations.
+4. A realistic merchant dashboard.
+5. An interactive developer documentation portal.
+6. An API playground.
+7. An interactive pricing experience.
+8. Payment checkout demonstrations.
+9. Financial analytics and reporting interfaces.
+10. A comprehensive support and company experience.
+
+The result should feel like a real international financial technology company preparing to serve businesses, developers, startups, enterprises and global merchants.
+
+IMPORTANT:
+
+Stripe is a reference for quality, clarity, developer experience, information architecture and professional presentation only.
+
+DO NOT copy Stripe's branding, logo, typography combinations, website layouts, illustrations, content, dashboard or recognizable visual compositions.
+
+Create a completely original fintech brand with its own identity, products, interface language and visual personality.
+
+Make all ordinary creative and technical decisions independently. Do not ask me to choose between colors, layouts, names, pages, components or implementation details.
+
+---
+
+# 2. ORIGINAL BRAND IDENTITY
+
+Invent a sophisticated global fintech brand.
+
+The name should be:
+
+- Short and memorable.
+- Internationally pronounceable.
+- Professional.
+- Modern.
+- Distinctive.
+- Suitable for a global financial technology company.
+
+Develop:
+
+- Brand name.
+- Logo and wordmark.
+- Brand tagline.
+- Mission.
+- Brand philosophy.
+- Visual identity.
+- Color palette.
+- Typography.
+- Iconography.
+- Illustration style.
+- Interface design language.
+
+The company should feel like an ambitious global financial infrastructure provider.
+
+Develop a consistent identity across the marketing website, dashboard, developer portal, checkout interface and all other experiences.
+
+Use a premium visual direction that combines:
+
+- Sophisticated fintech aesthetics.
+- Contemporary editorial design.
+- Intelligent data visualization.
+- Architectural layouts.
+- Beautiful financial diagrams.
+- Carefully composed gradients.
+- Subtle depth.
+- Exceptional typography.
+
+Use a restrained palette.
+
+Consider deep ink, sophisticated neutrals, warm whites, subtle lavender or violet accents, and carefully selected financial visualization colors.
+
+Do not use excessive neon, random glowing effects, unnecessary glassmorphism or generic startup gradients.
+
+Create a design system that is recognizable and consistent.
+
+---
+
+# 3. TECHNOLOGY STACK
+
+Use:
+
+### Core
+- React.
+- TypeScript.
+- Vite.
+- HTML5.
+- Modern CSS.
+
+### Animation
+- GSAP.
+- GSAP ScrollTrigger.
+- CSS transitions.
+- CSS animations where appropriate.
+
+### Data visualization
+- Recharts.
+- Custom SVG financial visualizations.
+- Canvas where genuinely beneficial.
+
+### Interface
+- Lucide React.
+- React Router.
+- Reusable components.
+- Context or a lightweight state-management solution.
+
+### Forms and validation
+- React Hook Form where beneficial.
+- Zod where beneficial.
+
+### Data and persistence
+- Centralized TypeScript data structures.
+- LocalStorage for appropriate demonstration preferences and simulated application state.
+- A clean service and API abstraction layer.
+
+Use current stable, mutually compatible package versions.
+
+Avoid unnecessary dependencies.
+
+Do not use a prebuilt template as a substitute for implementing the experience.
+
+Write genuine, maintainable TypeScript and React code.
+
+---
+
+# 4. COMPLETE WEBSITE ARCHITECTURE
+
+Build a comprehensive multi-page website.
+
+Do not stop at the homepage.
+
+Implement the following pages and application areas.
+
+## PAGE 1: HOMEPAGE
+
+The homepage must immediately establish the company's credibility and technological sophistication.
+
+### A. Navigation
+
+Create an elegant responsive navigation system.
+
+Include:
+
+- Brand logo.
+- Products.
+- Solutions.
+- Developers.
+- Resources.
+- Pricing.
+- Company.
+- Sign in.
+- Get started.
+
+Use sophisticated dropdown menus and mega menus.
+
+Navigation requirements:
+
+- Refined hover states.
+- Smooth opening and closing.
+- Proper keyboard navigation.
+- Responsive mobile navigation.
+- Clear active-page indicators.
+- Beautiful transition behavior.
+- Consistent positioning.
+
+### B. Hero section
+
+Create a visually extraordinary opening experience.
+
+Headline direction:
+
+"Move money without boundaries."
+
+You may develop an even stronger original headline.
+
+The hero must communicate that the company provides intelligent financial infrastructure for businesses everywhere.
+
+Include:
+
+- Strong headline.
+- Short supporting paragraph.
+- Primary CTA: Start building.
+- Secondary CTA: Explore the platform.
+- Sophisticated financial visualization.
+- Global payment activity representation.
+
+Create a visually impressive animated payment network.
+
+Show money moving between connected regions through an original animated financial diagram.
+
+Include animated transaction particles, interconnected nodes, currency indicators and subtle data movement.
+
+The visualization must look like an intelligently designed financial system, not random decorative lines.
+
+### C. Platform introduction
+
+Introduce the platform as a unified financial infrastructure system.
+
+Explain how businesses can manage:
+
+- Online payments.
+- Global collections.
+- Payouts.
+- Recurring billing.
+- Currency conversion.
+- Financial reporting.
+- Fraud prevention.
+- Developer integrations.
+
+Present these capabilities through beautiful visual compositions.
+
+### D. Global payments demonstration
+
+Create a compelling interactive visualization showing a payment moving from a customer to a merchant.
+
+Illustrate:
+
+1. Customer initiates payment.
+2. Payment information is securely transmitted.
+3. Transaction is authorized.
+4. Payment is processed.
+5. Merchant receives confirmation.
+6. Transaction appears in the merchant dashboard.
+
+Use animated SVG or CSS-based diagrams.
+
+Make the diagram interactive where appropriate.
+
+### E. Financial intelligence section
+
+Introduce the company's analytics and financial intelligence capabilities.
+
+Show:
+
+- Transaction volume.
+- Payment success rate.
+- Revenue trends.
+- Regional activity.
+- Payment methods.
+- Payout performance.
+
+Use beautiful animated charts with realistic demonstration data.
+
+### F. Developer experience section
+
+Show that the platform is developer-friendly.
+
+Include:
+
+- API code examples.
+- SDK illustrations.
+- Documentation previews.
+- Webhook event visualization.
+- Integration examples.
+
+Display code in a sophisticated editor-style interface.
+
+### G. Security and reliability
+
+Create a premium presentation of the platform's security principles.
+
+Discuss:
+
+- Encryption in transit.
+- Secure authentication.
+- Access controls.
+- Webhook signature verification.
+- Fraud monitoring.
+- Audit logging.
+- Data protection.
+
+Do not invent security certifications, regulatory approvals or compliance status.
+
+Clearly distinguish actual implemented security measures from future or illustrative platform capabilities.
+
+### H. Global reach
+
+Create an interactive world map or original geographic visualization.
+
+Allow visitors to explore selected regions and see illustrative payment activity.
+
+Do not invent actual country coverage or unsupported processing availability.
+
+Use clearly labeled demonstration data where the company has no real operating footprint.
+
+### I. Final CTA
+
+Create a powerful closing section encouraging businesses and developers to join the platform.
+
+### J. Footer
+
+Include:
+
+- Product links.
+- Solutions.
+- Developers.
+- Resources.
+- Company.
+- Support.
+- Legal.
+- Social links.
+- Newsletter interface.
+
+---
+
+## PAGE 2: PRODUCTS
+
+Create a comprehensive product overview page.
+
+Organize the platform into logical categories.
+
+### Core financial products
+
+1. Online Payments.
+2. Global Collections.
+3. Payouts.
+4. Recurring Billing.
+5. Subscription Management.
+6. Currency Conversion.
+7. Financial Reporting.
+8. Fraud Prevention.
+9. Payment Links.
+10. Checkout Infrastructure.
+
+Every product must have:
+
+- Original name.
+- Description.
+- Benefits.
+- Feature list.
+- Visual demonstration.
+- Relevant technical information.
+- Explore CTA.
+
+Avoid presenting every product as an identical card.
+
+Create different visual compositions based on the function of each product.
+
+### Product detail pages
+
+Create dedicated detail pages for the most important platform products.
+
+Each should contain:
+
+- Product hero.
+- Value proposition.
+- How it works.
+- Animated architecture diagram.
+- Features.
+- Use cases.
+- Technical capabilities.
+- Developer integration example.
+- Relevant FAQ.
+- CTA.
+
+---
+
+## PAGE 3: GLOBAL PAYMENTS
+
+Build a dedicated global payments page.
+
+Explain the complete payment journey.
+
+Include an animated diagram illustrating:
+
+Customer → Checkout → Payment Processing → Authorization → Confirmation → Merchant Settlement.
+
+Show how different payment methods fit into the payment flow.
+
+Create an interactive payment-method selector with illustrative examples:
+
+- Cards.
+- Bank transfers.
+- Digital wallets.
+- Mobile money.
+- Other supported regional payment methods.
+
+Do not claim that every method is supported in every country.
+
+Make payment-method availability configurable and clearly label demonstration capabilities.
+
+Create a regional exploration interface with sample regions, currencies and payment scenarios.
+
+---
+
+## PAGE 4: PRICING
+
+Create a sophisticated pricing page.
+
+Pricing must be clear, transparent and easy to understand.
+
+Develop pricing plans such as:
+
+- Starter.
+- Growth.
+- Enterprise.
+
+Use realistic illustrative prices and clearly label them as proposed demonstration pricing.
+
+Do not imply that the company has commercially approved or published real fees.
+
+Include:
+
+- Transaction fee examples.
+- Monthly platform costs where appropriate.
+- International transaction examples.
+- Payout fees.
+- Currency conversion examples.
+- Enterprise pricing information.
+
+### Interactive pricing calculator
+
+This must be a fully functional interface.
+
+Allow users to enter:
+
+- Monthly transaction volume.
+- Average transaction value.
+- Number of monthly transactions.
+- Percentage of international payments.
+- Currency conversion volume.
+
+Calculate and display estimated platform costs using the defined demonstration pricing rules.
+
+Show:
+
+- Estimated monthly transaction fees.
+- Estimated international fees.
+- Estimated currency conversion costs.
+- Estimated total.
+- Effective fee percentage.
+
+Update calculations instantly.
+
+Clearly communicate that these are illustrative estimates, not binding commercial quotations.
+
+### Pricing comparison
+
+Create a professional comparison table showing the differences between plans.
+
+Include features, transaction limits if applicable, support and enterprise capabilities.
+
+Make the table usable on mobile.
+
+---
+
+## PAGE 5: DEVELOPERS
+
+This must be one of the strongest parts of the website.
+
+Build a complete developer portal.
+
+It should feel like a serious professional API platform.
+
+### Developer landing page
+
+Include:
+
+- Developer hero.
+- API introduction.
+- Quick-start guide.
+- SDK examples.
+- API capabilities.
+- Webhook introduction.
+- Authentication explanation.
+- Documentation navigation.
+
+### Documentation architecture
+
+Create the following documentation sections:
+
+1. Introduction.
+2. Getting Started.
+3. Authentication.
+4. API Keys.
+5. Customers.
+6. Payment Intents.
+7. Payment Methods.
+8. Transactions.
+9. Refunds.
+10. Payouts.
+11. Subscriptions.
+12. Webhooks.
+13. Errors.
+14. Idempotency.
+15. Security.
+16. Testing.
+17. API Reference.
+
+Each documentation page must contain meaningful content.
+
+Use a polished three-column documentation layout:
+
+- Left sidebar navigation.
+- Main documentation content.
+- Right-side contextual navigation or code examples.
+
+Include:
+
+- Searchable documentation.
+- Copy-code buttons.
+- Syntax-highlighted examples.
+- Language selectors.
+- Request and response examples.
+- Tables.
+- Callouts.
+- Breadcrumbs.
+- Previous and next navigation.
+
+Use consistent code examples in TypeScript, JavaScript, Python and cURL where appropriate.
+
+Do not claim that an example endpoint is a live production API.
+
+Clearly label simulated endpoints and demonstration responses.
+
+### API playground
+
+Create an interactive API explorer.
+
+Users should be able to:
+
+- Select an endpoint.
+- Select an HTTP method.
+- Edit request parameters.
+- View generated request code.
+- Execute simulated requests.
+- Inspect response bodies.
+- See HTTP status codes.
+- Inspect response headers.
+- View execution time.
+
+Use a local simulation engine.
+
+Do not send real financial transactions.
+
+Make the experience feel like a genuine developer tool.
+
+---
+
+## PAGE 6: INTERACTIVE PAYMENT DEMO
+
+Create an impressive, fully interactive payment demonstration.
+
+This is one of the most important sections.
+
+Build a realistic merchant checkout interface.
+
+Include:
+
+- Product selection.
+- Order summary.
+- Currency selection.
+- Customer information.
+- Payment method selection.
+- Billing details.
+- Payment confirmation.
+
+Create a complete simulated payment flow.
+
+### Payment states
+
+1. Initial checkout.
+2. Customer information entered.
+3. Payment method selected.
+4. Processing animation.
+5. Payment successful.
+6. Payment declined.
+7. Payment requires additional action.
+8. Payment error.
+
+Make the states interactive and testable.
+
+Provide clear feedback.
+
+Create a transaction receipt after a successful simulated payment.
+
+Add a button to restart the demonstration.
+
+Use predefined test scenarios rather than accepting or processing real card payments.
+
+IMPORTANT:
+
+Never collect, store or transmit actual card details in this frontend demonstration.
+
+Use clearly marked synthetic payment data and safe test inputs.
+
+Do not connect to a real payment processor unless explicitly configured with authorized credentials and a secure backend.
+
+---
+
+# 5. MERCHANT DASHBOARD — A COMPLETE INTERACTIVE APPLICATION
+
+This is another major priority.
+
+Build a sophisticated merchant dashboard that feels like a real financial management product.
+
+It should be accessible through the website's sign-in or dashboard entry point.
+
+Use a separate dashboard layout.
+
+### A. Dashboard shell
+
+Include:
+
+- Sidebar navigation.
+- Top navigation.
+- Merchant profile.
+- Notifications.
+- Search.
+- Date range selector.
+- Currency selector.
+- Account menu.
+
+Create an elegant light interface with carefully selected dark surfaces and accent colors.
+
+The dashboard should feel professional, calm and information-rich.
+
+### B. Overview
+
+Display:
+
+- Total processed volume.
+- Net revenue.
+- Successful payments.
+- Failed payments.
+- Refunds.
+- Average transaction value.
+- Available balance.
+- Pending payouts.
+
+Use realistic synthetic financial data.
+
+Every metric should have an appropriate label.
+
+Include comparison against the previous period where meaningful.
+
+### C. Analytics
+
+Create professional charts for:
+
+- Payment volume over time.
+- Revenue over time.
+- Transaction success rates.
+- Payment method distribution.
+- Regional payment distribution.
+- Payout activity.
+- Refund trends.
+
+Use Recharts.
+
+Support:
+
+- 7-day view.
+- 30-day view.
+- 90-day view.
+- Custom date selection where practical.
+
+Charts must update when the selected period changes.
+
+Use tooltips, legends, accessible labels and useful formatting.
+
+Avoid unnecessary chart decoration.
+
+### D. Transactions
+
+Create a functional transaction management page.
+
+Include:
+
+- Transaction table.
+- Search.
+- Filtering.
+- Sorting.
+- Pagination.
+- Transaction status.
+- Payment method.
+- Customer.
+- Amount.
+- Currency.
+- Date.
+- Transaction reference.
+
+Create transaction detail drawers or pages.
+
+Display:
+
+- Transaction summary.
+- Timeline.
+- Customer details.
+- Payment information.
+- Processing information.
+- Refund state.
+- Relevant metadata.
+
+Use synthetic data.
+
+### E. Customers
+
+Create a customer management interface.
+
+Include:
+
+- Customer list.
+- Search.
+- Filtering.
+- Customer profiles.
+- Transaction history.
+- Total customer spending.
+- Customer status.
+
+Allow creation of synthetic customer records.
+
+### F. Payments
+
+Create a dedicated payments interface.
+
+Include:
+
+- Payment activity.
+- Successful payments.
+- Pending payments.
+- Failed payments.
+- Payment details.
+- Refund demonstrations.
+
+Allow simulated refund actions.
+
+Update the relevant dashboard state when a refund is performed.
+
+### G. Payouts
+
+Create a payouts interface.
+
+Include:
+
+- Available balance.
+- Pending balance.
+- Completed payouts.
+- Payout history.
+- Destination information.
+- Payout status.
+- Simulated payout request.
+
+Clearly indicate that payouts are demonstrations and no real funds are moved.
+
+### H. Billing and subscriptions
+
+Create:
+
+- Subscription list.
+- Customer subscription details.
+- Recurring billing records.
+- Subscription status.
+- Upcoming invoice examples.
+- Cancellation demonstration.
+
+### I. Disputes
+
+Create a dispute management interface.
+
+Include:
+
+- Dispute list.
+- Dispute status.
+- Dispute amount.
+- Related transaction.
+- Evidence checklist.
+- Response deadline examples.
+
+All data must be synthetic.
+
+### J. Reports
+
+Allow users to explore financial reports.
+
+Include:
+
+- Revenue reports.
+- Transaction reports.
+- Payout reports.
+- Refund reports.
+
+Implement CSV export for appropriate demonstration datasets.
+
+### K. Settings
+
+Include:
+
+- Business profile.
+- Display preferences.
+- Notification preferences.
+- API key demonstration interface.
+- Webhook endpoint demonstration.
+- Team member interface.
+- Security settings.
+
+Never generate or expose real secret API keys in a client-side application.
+
+Use clearly marked demonstration credentials.
+
+### Dashboard functionality requirements
+
+The dashboard must not be a static collection of attractive cards.
+
+Implement real frontend interactions.
+
+Search, filters, sorting, tabs, date ranges, charts, drawers, forms, tables and actions must work.
+
+Maintain consistent application state.
+
+Persist appropriate demonstration preferences and data locally.
+
+Provide empty states, loading states and error feedback.
+
+---
+
+# 6. ADVANCED FINANCIAL VISUALIZATIONS
+
+Financial diagrams must become one of the company's defining visual elements.
+
+Develop original, sophisticated visualizations.
+
+### A. Global transaction network
+
+Create an interactive geographic payment network.
+
+Display:
+
+- Regional nodes.
+- Connection lines.
+- Animated transaction movement.
+- Currency labels.
+- Transaction indicators.
+
+Allow selecting regions to reveal illustrative activity.
+
+### B. Payment flow visualization
+
+Show the lifecycle of a payment.
+
+Use connected stages and animated status transitions.
+
+### C. Financial volume visualization
+
+Use beautiful animated charts to communicate transaction growth.
+
+### D. Revenue distribution
+
+Show how transaction volume is distributed across regions and payment categories.
+
+### E. Currency conversion
+
+Build an interactive currency conversion demonstration.
+
+Use clearly labeled illustrative exchange rates or a configurable local sample-rate dataset.
+
+Never imply simulated rates are live market quotes.
+
+### F. Payout visualization
+
+Illustrate how collected funds move through a simulated settlement and payout lifecycle.
+
+Use clear stages and realistic status labels.
+
+Use SVG, CSS, GSAP and Recharts as appropriate.
+
+Do not make every chart look identical.
+
+---
+
+# 7. ADVANCED GSAP ANIMATION SYSTEM
+
+Develop a coherent animation system.
+
+Use GSAP and ScrollTrigger for:
+
+- Hero animations.
+- Financial network movement.
+- Payment flow demonstrations.
+- Section reveals.
+- Product-style financial presentations.
+- Chart introductions.
+- Documentation transitions.
+- Dashboard microinteractions.
+- Navigation transitions.
+
+Use sophisticated easing and controlled durations.
+
+Create smooth sequences with carefully planned timing.
+
+Avoid excessive motion.
+
+Do not animate financial figures in ways that suggest actual live transactions when they are demonstration data.
+
+Provide reduced-motion alternatives.
+
+Ensure animation cleanup and avoid duplicate ScrollTriggers.
+
+Never hijack scrolling.
+
+---
+
+# 8. DESIGN SYSTEM AND UI COMPONENTS
+
+Build a reusable design system.
+
+Create consistent components for:
+
+- Buttons.
+- Inputs.
+- Selectors.
+- Dropdowns.
+- Tabs.
+- Modals.
+- Drawers.
+- Cards.
+- Tables.
+- Tooltips.
+- Badges.
+- Notifications.
+- Charts.
+- Code blocks.
+- Navigation.
+- Sidebars.
+- Search interfaces.
+- Empty states.
+- Loading states.
+- Error states.
+
+Define design tokens for:
+
+- Colors.
+- Typography.
+- Spacing.
+- Radius.
+- Shadows.
+- Borders.
+- Animation durations.
+- Breakpoints.
+
+All pages must feel like parts of the same product ecosystem.
+
+Do not create inconsistent button styles or randomly different component appearances.
+
+---
+
+# 9. RESPONSIVE DESIGN
+
+The entire experience must work exceptionally well on:
+
+- Large desktop screens.
+- Standard desktop screens.
+- Laptops.
+- Tablets.
+- Smartphones.
+- Small mobile devices.
+
+Do not simply shrink desktop layouts.
+
+Adapt each interface intelligently.
+
+For the dashboard:
+
+- Use collapsible side navigation.
+- Provide mobile-friendly transaction tables.
+- Use responsive charts.
+- Prevent clipped content.
+- Make drawers fit smaller screens.
+
+For documentation:
+
+- Make the sidebar collapsible.
+- Keep code blocks readable.
+- Provide mobile navigation.
+
+For the pricing calculator:
+
+- Stack inputs and results elegantly.
+- Preserve clear financial summaries.
+
+For financial diagrams:
+
+- Scale and reorganize nodes.
+- Avoid unreadable labels.
+- Preserve essential interactions.
+
+Test at multiple viewport sizes.
+
+Avoid horizontal overflow and overlapping elements.
+
+---
+
+# 10. SECURITY, PRIVACY AND FINANCIAL COMPLIANCE
+
+Treat this as a financial technology product.
+
+Implement secure frontend practices.
+
+Requirements:
+
+- Never expose secret API keys.
+- Never store actual payment card information.
+- Avoid unsafe HTML injection.
+- Validate user input.
+- Avoid exposing internal errors.
+- Protect application routes appropriately within the demo.
+- Use secure external links.
+- Avoid unnecessary third-party scripts.
+- Clearly distinguish synthetic data from actual financial information.
+
+Do not pretend that a frontend-only demonstration is a production financial processing system.
+
+Do not claim regulatory approval, banking licenses, PCI DSS certification, PSD2 compliance or other certifications without verifiable implementation and authorization.
+
+Create appropriate legal and informational pages:
+
+- Privacy Policy.
+- Terms of Service.
+- Cookie Policy.
+- Security.
+- Acceptable Use.
+- Risk Disclosure.
+
+These may be clearly identified as demonstration drafts requiring legal review before commercial use.
+
+---
+
+# 11. PERFORMANCE AND ENGINEERING QUALITY
+
+Prioritize a fast, stable application.
+
+Implement:
+
+- Route-based code splitting.
+- Lazy loading.
+- Optimized assets.
+- Efficient chart rendering.
+- Component memoization where justified.
+- Proper event cleanup.
+- GSAP cleanup.
+- Responsive images.
+- Efficient state updates.
+- Minimal dependencies.
+
+Avoid:
+
+- Giant components.
+- Duplicate code.
+- Excessive abstraction.
+- Unnecessary animation loops.
+- Fake interactions.
+- Hardcoded repeated data.
+- Dead buttons.
+- Broken links.
+- Unused files.
+- Console errors.
+
+Use TypeScript properly.
+
+Centralize shared types and application data.
+
+Use a consistent folder structure.
+
+Suggested architecture:
+
+src/
+  app/
+    App.tsx
+    router.tsx
+
+  components/
+    ui/
+    layout/
+    navigation/
+    charts/
+    diagrams/
+    forms/
+    tables/
+
+  pages/
+    Home.tsx
+    Products.tsx
+    ProductDetail.tsx
+    GlobalPayments.tsx
+    Pricing.tsx
+    Developers.tsx
+    ApiExplorer.tsx
+    PaymentDemo.tsx
+    About.tsx
+    Support.tsx
+
+  dashboard/
+    layout/
+    pages/
+      Overview.tsx
+      Analytics.tsx
+      Transactions.tsx
+      TransactionDetails.tsx
+      Customers.tsx
+      Payments.tsx
+      Payouts.tsx
+      Billing.tsx
+      Disputes.tsx
+      Reports.tsx
+      Settings.tsx
+
+  docs/
+    components/
+    content/
+    pages/
+
+  features/
+    checkout/
+    pricing/
+    transactions/
+    payments/
+    customers/
+    subscriptions/
+    payouts/
+
+  animations/
+    gsap.ts
+    scroll.ts
+
+  data/
+    products.ts
+    pricing.ts
+    transactions.ts
+    customers.ts
+    analytics.ts
+    documentation.ts
+
+  services/
+    api.ts
+    paymentSimulator.ts
+    transactionService.ts
+
+  hooks/
+  context/
+  types/
+  utils/
+
+  styles/
+    globals.css
+    variables.css
+    animations.css
+
+  assets/
+    images/
+    icons/
+
+Adjust this architecture intelligently.
+
+Do not create empty files or excessive folder nesting.
+
+---
+
+# 12. FUNCTIONALITY AND INTERACTION AUDIT
+
+Every visible interactive element must work.
+
+Test:
+
+- Navigation.
+- Mega menus.
+- Search.
+- Product links.
+- Pricing calculator.
+- Pricing selectors.
+- Payment demonstrations.
+- Payment states.
+- Transaction tables.
+- Filtering.
+- Sorting.
+- Pagination.
+- Charts.
+- Date selection.
+- API playground.
+- Code copying.
+- Documentation navigation.
+- Dashboard sidebar.
+- Customer creation.
+- Simulated refunds.
+- Simulated payouts.
+- CSV exports.
+- Forms.
+- Notifications.
+- Responsive navigation.
+
+Make all interactions provide appropriate feedback.
+
+If a feature is simulated, clearly communicate that it is simulated.
+
+Do not create controls that appear functional but do nothing.
+
+---
+
+# 13. FINAL QUALITY ASSURANCE
+
+Before declaring the project complete:
+
+1. Inspect all pages.
+2. Run the production build.
+3. Resolve TypeScript errors.
+4. Test all routes.
+5. Test important interactions.
+6. Test dashboard state updates.
+7. Verify chart data consistency.
+8. Verify pricing calculations.
+9. Verify checkout simulation.
+10. Test mobile layouts.
+11. Test keyboard navigation.
+12. Test reduced-motion behavior.
+13. Inspect console errors.
+14. Inspect broken assets.
+15. Verify that no fake production integrations are presented as real.
+
+Fix problems rather than simply listing them.
+
+Do not claim a test passed unless it was actually executed.
+
+---
+
+# 14. FINAL EXECUTION DIRECTIVE
+
+BUILD THE ENTIRE PROJECT NOW.
+
+This is a single comprehensive development task.
+
+Do not stop after the homepage.
+
+Do not give me a wireframe instead of an implementation.
+
+Do not only provide a plan.
+
+Do not ask me to approve every section.
+
+Do not leave important pages unfinished.
+
+Do not use generic placeholder content.
+
+Do not leave buttons nonfunctional.
+
+Do not fake real payment processing.
+
+Make the strongest design and architecture decisions yourself.
+
+Implement the entire experience in the existing development environment.
+
+Prioritize completeness, consistency, functionality, exceptional design and maintainability.
+
+If an external integration is unavailable, implement a well-structured local simulation and clearly label it.
+
+At the end, provide:
+
+- The original brand identity.
+- All implemented pages.
+- Major interactive features.
+- Dashboard capabilities.
+- Developer portal capabilities.
+- Payment demonstration capabilities.
+- Technologies and dependencies.
+- Actual tests performed and their results.
+- Any remaining limitations.
+- Exact instructions for running the application.
+
+## THE FINAL STANDARD
+
+Imagine this product being evaluated by the world's leading fintech founders, enterprise product designers, financial infrastructure engineers and senior frontend developers.
+
+It must look credible enough to represent an ambitious global payments company.
+
+It must be sophisticated enough to impress experienced developers.
+
+It must be usable enough that a merchant can understand the platform immediately.
+
+It must be technically organized enough to serve as a serious software engineering portfolio project.
+
+Create something original, exceptional and memorable.
+
+DO NOT SETTLE FOR AN ORDINARY FINTECH WEBSITE.
+
+BUILD THE COMPLETE EXPERIENCE.

@@ -1,0 +1,46 @@
+:root {
+  /* Core Canvas & Surfaces (60-30-10 discipline) */
+  --virel-canvas: #FAF9F6;
+  --virel-surface: #FFFFFF;
+  --virel-surface-muted: #F3F5F8;
+
+  /* Ink & Typography */
+  --virel-ink: #0F172A;
+  --virel-ink-secondary: #475569;
+  --virel-ink-muted: #64748B;
+
+  /* Hairline Borders */
+  --virel-border: #E2E6EE;
+  --virel-border-strong: #CBD5E1;
+
+  /* Accent System (10% budget) */
+  --virel-accent: #4F46E5;
+  --virel-accent-hover: #4338CA;
+  --virel-accent-soft: #EEF2FF;
+
+  /* Semantic Financial Visualization Colors */
+  --virel-emerald: #059669;
+  --virel-amber: #D97706;
+  --virel-crimson: #DC2626;
+  --virel-teal: #0891B2;
+
+  /* Typography */
+  --font-display: 'Bricolage Grotesque', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Radius Scale */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+
+  /* Shadows (single subtle elevation) */
+  --shadow-subtle: 0 1px 2px rgba(15, 23, 42, 0.04), 0 4px 14px rgba(15, 23, 42, 0.03);
+  --shadow-elevated: 0 10px 30px -10px rgba(15, 23, 42, 0.12), 0 2px 6px rgba(15, 23, 42, 0.04);
+
+  /* Motion */
+  --ease-settle: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-fast: 150ms;
+  --duration-base: 220ms;
+}
